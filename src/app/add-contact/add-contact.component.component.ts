@@ -1,4 +1,4 @@
-import { ClientService } from './../services/client.service';
+import { ClientService } from '../services/client.service';
 import { Component, OnInit } from '@angular/core';
 import { FormsModule } from '@angular/forms';
 import { Client } from '../model/client.model';
